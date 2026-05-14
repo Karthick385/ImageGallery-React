@@ -1,0 +1,16 @@
+import React from "react";
+import "./card.css";
+
+function ImageCard(props) {
+  return (
+    <div className="card">
+      <img src={props.image.img} alt={props.image.title} />
+
+      <h2>{props.image.title}</h2>
+
+      <p>{props.image.description}</p>
+    </div>
+  );
+}
+
+export default ImageCard;
